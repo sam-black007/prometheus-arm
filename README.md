@@ -118,7 +118,6 @@ All diagrams are pre-generated in [`docs/assets/`](docs/assets/).
 | Asset | Description |
 |-------|-------------|
 | [`architecture.png`](docs/assets/architecture.png) | Full system architecture: user/GUI → MoveIt planning → IKFast → trajectory execution → Gazebo/real with safety interlock (`/emergency_stop`). 1100×520. |
-| [`spec-chart.png`](docs/assets/spec-chart.png) | Kinematic specification chart: 6 revolute joints (BJ, SJ, EJ, W1J, W2J, W3J) + prismatic finger_joint with limits, masses, and reach (~560 mm). 920×420. |
 | [`social-preview.png`](docs/assets/social-preview.png) | Repository social card for GitHub/Open Graph. 1280×640. |
 
 <p align="center">
@@ -127,7 +126,6 @@ All diagrams are pre-generated in [`docs/assets/`](docs/assets/).
 </p>
 
 <p align="center">
-  <img src="docs/assets/spec-chart.png" alt="Kinematic Specification Chart" width="720"><br>
   <em>Figure 2 — Joint limits, link masses, and reach envelope</em>
 </p>
 
@@ -213,7 +211,7 @@ prometheus-arm/
 ├── owr_manipulation/                             # C++ motion nodes (PickNPlace, ArmMotion) + safety_node.py
 ├── owr_gripper_ikfast_arm_manipulator_plugin/    # OpenRAVE IKFast analytical solver plugin for MoveIt
 ├── docs/                                         # Technical reference, industrial hardening checklist
-│   └── assets/                                   # Pre-generated PNGs (architecture, spec-chart, social-preview)
+│   └── assets/                                   # Pre-generated PNGs (architecture, social-preview)
 └── images/                                       # Legacy diagrams (referenced by docs/)
 ```
 
