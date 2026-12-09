@@ -274,7 +274,7 @@ prometheus-arm/
 | **Sam Joseph Thimothy** | Robotics Software · Motion Planning · Safety Systems |
 | | [![GitHub](https://img.shields.io/badge/GitHub-sam--black007-181717?logo=github)](https://github.com/sam-black007) |
 
-*Sole author across 9 commits on `main` branch. Repository created as an industrial hardening reference for the OWR 6-DOF manipulator platform.*
+*Sole author — Sam Joseph Thimothy. Repository created as an industrial hardening reference for the OWR 6-DOF manipulator platform.*
 
 ---
 
