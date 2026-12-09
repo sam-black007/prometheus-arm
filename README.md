@@ -278,14 +278,6 @@ prometheus-arm/
 
 ---
 
-## ⭐ Star History
-
-If this reference architecture helps your workcell, consider starring the repo — it signals maintenance priority.
-
-[![Star History Chart](https://api.star-history.com/svg?repos=sam-black007/prometheus-arm&type=Date)](https://star-history.com/#sam-black007/prometheus-arm&Date)
-
----
-
 ## 📄 License
 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for full text.
