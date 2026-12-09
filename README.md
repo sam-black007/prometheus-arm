@@ -37,7 +37,7 @@
 - [Workspace & Packages](#-workspace--packages)
 - [What's in the Bundle](#-whats-in-the-bundle)
 - [FAQ](#-faq)
-- [Roadmap (Planned — Not Shipped)](#-roadmap-planned---not-shipped)
+- [Roadmap (Planned — Not Shipped)](#-roadmap-planned--not-shipped)
 - [Contributors](#-contributors)
 - [License](#-license)
 
